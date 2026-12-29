@@ -1,0 +1,12 @@
+[package]
+name = "recluse"
+version = "0.1.0"
+edition = "2021"
+description = "MicroVM sandbox with automatic checkpoints and undo"
+
+[[bin]]
+name = "recluse"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 2
